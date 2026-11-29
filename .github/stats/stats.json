@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T11:58:25Z",
+  "generated_at": "2026-11-29T12:10:35Z",
   "login": "GVLTodorov",
   "name": "Georgi Todorov",
   "followers": 5,
@@ -8,8 +8,8 @@
   "repos_total": 15,
   "repos_public": 7,
   "repos_private": 8,
-  "commits_last_year": 772,
-  "commits_all_time": 3452,
+  "commits_last_year": 778,
+  "commits_all_time": 3459,
   "commits_per_year": {
     "2019": 0,
     "2020": 962,
@@ -18,7 +18,7 @@
     "2023": 377,
     "2024": 93,
     "2025": 204,
-    "2026": 742
+    "2026": 749
   },
   "prs_total": 50,
   "prs_merged": 42,
@@ -32,70 +32,70 @@
       "color": "#3572A5",
       "size": 3117780,
       "repos": 2,
-      "percent": 34.97
+      "percent": 33.98
     },
     {
       "name": "C#",
       "color": "#7355dd",
-      "size": 2655140,
-      "repos": 7,
-      "percent": 29.78
+      "size": 2814559,
+      "repos": 8,
+      "percent": 30.68
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "size": 1894050,
-      "repos": 3,
-      "percent": 21.25
+      "size": 1973446,
+      "repos": 4,
+      "percent": 21.51
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "size": 531717,
-      "repos": 6,
-      "percent": 5.96
+      "size": 546214,
+      "repos": 7,
+      "percent": 5.95
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "size": 300543,
-      "repos": 6,
-      "percent": 3.37
+      "size": 303631,
+      "repos": 7,
+      "percent": 3.31
     },
     {
       "name": "Go",
       "color": "#00ADD8",
       "size": 262736,
       "repos": 1,
-      "percent": 2.95
+      "percent": 2.86
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "size": 66540,
+      "size": 67644,
       "repos": 7,
-      "percent": 0.75
+      "percent": 0.74
     },
     {
       "name": "RouterOS Script",
       "color": "#DE3941",
       "size": 33806,
       "repos": 1,
-      "percent": 0.38
+      "percent": 0.37
     },
     {
       "name": "Dockerfile",
       "color": "#384d54",
-      "size": 26882,
-      "repos": 12,
-      "percent": 0.3
+      "size": 28341,
+      "repos": 13,
+      "percent": 0.31
     },
     {
       "name": "PowerShell",
       "color": "#012456",
-      "size": 17946,
-      "repos": 2,
-      "percent": 0.2
+      "size": 19244,
+      "repos": 3,
+      "percent": 0.21
     },
     {
       "name": "Shell",
@@ -105,7 +105,7 @@
       "percent": 0.09
     }
   ],
-  "languages_total_bytes": 8914959,
+  "languages_total_bytes": 9175220,
   "settings": {
     "affiliations": [
       "OWNER"
