@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:10:35Z",
+  "generated_at": "2026-11-30T13:57:46Z",
   "login": "GVLTodorov",
   "name": "Georgi Todorov",
   "followers": 5,
@@ -8,8 +8,8 @@
   "repos_total": 15,
   "repos_public": 7,
   "repos_private": 8,
-  "commits_last_year": 778,
-  "commits_all_time": 3459,
+  "commits_last_year": 793,
+  "commits_all_time": 3474,
   "commits_per_year": {
     "2019": 0,
     "2020": 962,
@@ -18,7 +18,7 @@
     "2023": 377,
     "2024": 93,
     "2025": 204,
-    "2026": 749
+    "2026": 764
   },
   "prs_total": 50,
   "prs_merged": 42,
@@ -28,84 +28,84 @@
   "contributed_to_external": 4,
   "languages": [
     {
+      "name": "C#",
+      "color": "#7355dd",
+      "size": 3178686,
+      "repos": 8,
+      "percent": 32.09
+    },
+    {
       "name": "Python",
       "color": "#3572A5",
       "size": 3117780,
       "repos": 2,
-      "percent": 33.98
-    },
-    {
-      "name": "C#",
-      "color": "#7355dd",
-      "size": 2814559,
-      "repos": 8,
-      "percent": 30.68
+      "percent": 31.48
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "size": 1973446,
+      "size": 2246862,
       "repos": 4,
-      "percent": 21.51
+      "percent": 22.68
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "size": 546214,
+      "size": 634773,
       "repos": 7,
-      "percent": 5.95
+      "percent": 6.41
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "size": 303631,
+      "size": 304946,
       "repos": 7,
-      "percent": 3.31
+      "percent": 3.08
     },
     {
       "name": "Go",
       "color": "#00ADD8",
       "size": 262736,
       "repos": 1,
-      "percent": 2.86
+      "percent": 2.65
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
       "size": 67644,
       "repos": 7,
-      "percent": 0.74
+      "percent": 0.68
     },
     {
       "name": "RouterOS Script",
       "color": "#DE3941",
       "size": 33806,
       "repos": 1,
-      "percent": 0.37
+      "percent": 0.34
     },
     {
       "name": "Dockerfile",
       "color": "#384d54",
       "size": 28341,
       "repos": 13,
-      "percent": 0.31
+      "percent": 0.29
     },
     {
       "name": "PowerShell",
       "color": "#012456",
-      "size": 19244,
+      "size": 21458,
       "repos": 3,
-      "percent": 0.21
+      "percent": 0.22
     },
     {
       "name": "Shell",
       "color": "#89e051",
       "size": 7819,
       "repos": 6,
-      "percent": 0.09
+      "percent": 0.08
     }
   ],
-  "languages_total_bytes": 9175220,
+  "languages_total_bytes": 9904851,
   "settings": {
     "affiliations": [
       "OWNER"
