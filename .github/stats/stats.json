@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T21:30:24Z",
+  "generated_at": "2026-12-03T02:38:49Z",
   "login": "GVLTodorov",
   "name": "Georgi Todorov",
   "followers": 5,
@@ -8,8 +8,8 @@
   "repos_total": 14,
   "repos_public": 6,
   "repos_private": 8,
-  "commits_last_year": 757,
-  "commits_all_time": 3438,
+  "commits_last_year": 758,
+  "commits_all_time": 3443,
   "commits_per_year": {
     "2019": 0,
     "2020": 962,
@@ -18,7 +18,7 @@
     "2023": 377,
     "2024": 93,
     "2025": 204,
-    "2026": 728
+    "2026": 733
   },
   "prs_total": 63,
   "prs_merged": 55,
@@ -32,33 +32,33 @@
       "color": "#7355dd",
       "size": 3181986,
       "repos": 7,
-      "percent": 32.06
+      "percent": 32.04
     },
     {
       "name": "Python",
       "color": "#3572A5",
       "size": 3117780,
       "repos": 2,
-      "percent": 31.41
+      "percent": 31.39
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "size": 2246862,
+      "size": 2250855,
       "repos": 3,
-      "percent": 22.64
+      "percent": 22.66
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "size": 634773,
+      "size": 636179,
       "repos": 6,
-      "percent": 6.39
+      "percent": 6.41
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "size": 304946,
+      "size": 305149,
       "repos": 6,
       "percent": 3.07
     },
@@ -105,7 +105,7 @@
       "percent": 0.08
     }
   ],
-  "languages_total_bytes": 9926290,
+  "languages_total_bytes": 9931892,
   "settings": {
     "affiliations": [
       "OWNER"
