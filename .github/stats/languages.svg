@@ -11,14 +11,14 @@
 </style>
 <rect class="bg" x="0.5" y="0.5" rx="6" width="494" height="199"/>
 <text class="title" x="25" y="36">Most Used Languages</text>
-<clipPath id="bar"><rect x="25" y="54" width="445" height="8" rx="4"/></clipPath><rect class="track" x="25" y="54" width="445" height="8" rx="4"/><g clip-path="url(#bar)"><rect class="seg" x="25.00" y="53" width="142.57" height="10" fill="#7355dd"/><rect class="seg" x="167.57" y="53" width="139.69" height="10" fill="#3572A5"/><rect class="seg" x="307.26" y="53" width="100.85" height="10" fill="#3178c6"/><rect class="seg" x="408.11" y="53" width="28.50" height="10" fill="#e34c26"/><rect class="seg" x="436.62" y="53" width="13.67" height="10" fill="#663399"/><rect class="seg" x="450.29" y="53" width="11.77" height="10" fill="#00ADD8"/><rect class="seg" x="462.06" y="53" width="3.03" height="10" fill="#f1e05a"/><rect class="seg" x="465.09" y="53" width="2.08" height="10" fill="#384d54"/><rect class="track" x="467.17" y="54" width="2.83" height="8"/></g>
-<g transform="translate(25,86)"><circle cx="5" cy="-4" r="5" fill="#7355dd"/><text class="lang" x="16" y="0">C# 32.04%</text></g>
-<g transform="translate(247,86)"><circle cx="5" cy="-4" r="5" fill="#3572A5"/><text class="lang" x="16" y="0">Python 31.39%</text></g>
-<g transform="translate(25,110)"><circle cx="5" cy="-4" r="5" fill="#3178c6"/><text class="lang" x="16" y="0">TypeScript 22.66%</text></g>
-<g transform="translate(247,110)"><circle cx="5" cy="-4" r="5" fill="#e34c26"/><text class="lang" x="16" y="0">HTML 6.41%</text></g>
-<g transform="translate(25,134)"><circle cx="5" cy="-4" r="5" fill="#663399"/><text class="lang" x="16" y="0">CSS 3.07%</text></g>
-<g transform="translate(247,134)"><circle cx="5" cy="-4" r="5" fill="#00ADD8"/><text class="lang" x="16" y="0">Go 2.65%</text></g>
+<clipPath id="bar"><rect x="25" y="54" width="445" height="8" rx="4"/></clipPath><rect class="track" x="25" y="54" width="445" height="8" rx="4"/><g clip-path="url(#bar)"><rect class="seg" x="25.00" y="53" width="154.84" height="10" fill="#7355dd"/><rect class="seg" x="179.84" y="53" width="133.96" height="10" fill="#3572A5"/><rect class="seg" x="313.80" y="53" width="96.71" height="10" fill="#3178c6"/><rect class="seg" x="410.51" y="53" width="27.33" height="10" fill="#e34c26"/><rect class="seg" x="437.85" y="53" width="13.11" height="10" fill="#663399"/><rect class="seg" x="450.96" y="53" width="11.29" height="10" fill="#00ADD8"/><rect class="seg" x="462.25" y="53" width="3.04" height="10" fill="#f1e05a"/><rect class="seg" x="465.29" y="53" width="2.00" height="10" fill="#384d54"/><rect class="track" x="467.29" y="54" width="2.71" height="8"/></g>
+<g transform="translate(25,86)"><circle cx="5" cy="-4" r="5" fill="#7355dd"/><text class="lang" x="16" y="0">C# 34.80%</text></g>
+<g transform="translate(247,86)"><circle cx="5" cy="-4" r="5" fill="#3572A5"/><text class="lang" x="16" y="0">Python 30.10%</text></g>
+<g transform="translate(25,110)"><circle cx="5" cy="-4" r="5" fill="#3178c6"/><text class="lang" x="16" y="0">TypeScript 21.73%</text></g>
+<g transform="translate(247,110)"><circle cx="5" cy="-4" r="5" fill="#e34c26"/><text class="lang" x="16" y="0">HTML 6.14%</text></g>
+<g transform="translate(25,134)"><circle cx="5" cy="-4" r="5" fill="#663399"/><text class="lang" x="16" y="0">CSS 2.95%</text></g>
+<g transform="translate(247,134)"><circle cx="5" cy="-4" r="5" fill="#00ADD8"/><text class="lang" x="16" y="0">Go 2.54%</text></g>
 <g transform="translate(25,158)"><circle cx="5" cy="-4" r="5" fill="#f1e05a"/><text class="lang" x="16" y="0">JavaScript 0.68%</text></g>
-<g transform="translate(247,158)"><circle cx="5" cy="-4" r="5" fill="#384d54"/><text class="lang" x="16" y="0">Dockerfile 0.47%</text></g>
-<text class="muted" x="470" y="186" text-anchor="end">14 repos · updated 2026-12-03</text>
+<g transform="translate(247,158)"><circle cx="5" cy="-4" r="5" fill="#384d54"/><text class="lang" x="16" y="0">Dockerfile 0.45%</text></g>
+<text class="muted" x="470" y="186" text-anchor="end">12 repos · updated 2026-12-04</text>
 </svg>
