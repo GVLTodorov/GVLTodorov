@@ -21,8 +21,6 @@ complex ideas and communicate in a concise and efficient manner.
 
 [Exporrters](https://github.com/GVLTodorov/Exporrters)
 
-[Monorepo](https://github.com/GVLTodorov/Monorepo)
-
 [Workshop](https://github.com/GVLTodorov/Workshop)
 
 ### Stats
