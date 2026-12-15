@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:37:58Z",
+  "generated_at": "2026-12-15T23:26:40Z",
   "login": "GVLTodorov",
   "name": "Georgi Todorov",
   "followers": 5,
@@ -8,8 +8,8 @@
   "repos_total": 12,
   "repos_public": 5,
   "repos_private": 7,
-  "commits_last_year": 793,
-  "commits_all_time": 3485,
+  "commits_last_year": 797,
+  "commits_all_time": 3489,
   "commits_per_year": {
     "2019": 0,
     "2020": 962,
@@ -18,7 +18,7 @@
     "2023": 377,
     "2024": 93,
     "2025": 200,
-    "2026": 779
+    "2026": 783
   },
   "prs_total": 69,
   "prs_merged": 61,
@@ -30,7 +30,7 @@
     {
       "name": "C#",
       "color": "#7355dd",
-      "size": 3638035,
+      "size": 3638107,
       "repos": 5,
       "percent": 34.93
     },
@@ -105,7 +105,7 @@
       "percent": 0.08
     }
   ],
-  "languages_total_bytes": 10415346,
+  "languages_total_bytes": 10415418,
   "settings": {
     "affiliations": [
       "OWNER"
