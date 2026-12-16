@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T23:26:40Z",
+  "generated_at": "2026-12-16T14:35:05Z",
   "login": "GVLTodorov",
   "name": "Georgi Todorov",
   "followers": 5,
@@ -8,8 +8,8 @@
   "repos_total": 12,
   "repos_public": 5,
   "repos_private": 7,
-  "commits_last_year": 797,
-  "commits_all_time": 3489,
+  "commits_last_year": 806,
+  "commits_all_time": 3498,
   "commits_per_year": {
     "2019": 0,
     "2020": 962,
@@ -18,7 +18,7 @@
     "2023": 377,
     "2024": 93,
     "2025": 200,
-    "2026": 783
+    "2026": 792
   },
   "prs_total": 69,
   "prs_merged": 61,
@@ -65,7 +65,7 @@
     {
       "name": "Go",
       "color": "#00ADD8",
-      "size": 262736,
+      "size": 262137,
       "repos": 1,
       "percent": 2.52
     },
@@ -105,7 +105,7 @@
       "percent": 0.08
     }
   ],
-  "languages_total_bytes": 10415418,
+  "languages_total_bytes": 10414819,
   "settings": {
     "affiliations": [
       "OWNER"
