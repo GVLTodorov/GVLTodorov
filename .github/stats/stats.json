@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:49:55Z",
+  "generated_at": "2026-12-19T09:25:23Z",
   "login": "GVLTodorov",
   "name": "Georgi Todorov",
   "followers": 5,
@@ -8,8 +8,8 @@
   "repos_total": 12,
   "repos_public": 5,
   "repos_private": 7,
-  "commits_last_year": 818,
-  "commits_all_time": 3510,
+  "commits_last_year": 829,
+  "commits_all_time": 3521,
   "commits_per_year": {
     "2019": 0,
     "2020": 962,
@@ -18,7 +18,7 @@
     "2023": 377,
     "2024": 93,
     "2025": 200,
-    "2026": 804
+    "2026": 815
   },
   "prs_total": 69,
   "prs_merged": 61,
@@ -32,14 +32,14 @@
       "color": "#7355dd",
       "size": 3638107,
       "repos": 5,
-      "percent": 34.93
+      "percent": 34.92
     },
     {
       "name": "Python",
       "color": "#3572A5",
       "size": 3141145,
       "repos": 2,
-      "percent": 30.16
+      "percent": 30.15
     },
     {
       "name": "TypeScript",
@@ -65,9 +65,9 @@
     {
       "name": "Go",
       "color": "#00ADD8",
-      "size": 262137,
+      "size": 264978,
       "repos": 1,
-      "percent": 2.52
+      "percent": 2.54
     },
     {
       "name": "JavaScript",
@@ -105,7 +105,7 @@
       "percent": 0.08
     }
   ],
-  "languages_total_bytes": 10414819,
+  "languages_total_bytes": 10417660,
   "settings": {
     "affiliations": [
       "OWNER"
