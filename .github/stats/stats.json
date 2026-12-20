@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:25:23Z",
+  "generated_at": "2026-12-20T09:32:52Z",
   "login": "GVLTodorov",
   "name": "Georgi Todorov",
   "followers": 5,
@@ -8,8 +8,8 @@
   "repos_total": 12,
   "repos_public": 5,
   "repos_private": 7,
-  "commits_last_year": 829,
-  "commits_all_time": 3521,
+  "commits_last_year": 888,
+  "commits_all_time": 3580,
   "commits_per_year": {
     "2019": 0,
     "2020": 962,
@@ -18,11 +18,11 @@
     "2023": 377,
     "2024": 93,
     "2025": 200,
-    "2026": 815
+    "2026": 874
   },
-  "prs_total": 69,
-  "prs_merged": 61,
-  "issues_total": 4,
+  "prs_total": 92,
+  "prs_merged": 80,
+  "issues_total": 9,
   "reviews_all_time": 0,
   "contributed_to": 16,
   "contributed_to_external": 4,
@@ -30,30 +30,30 @@
     {
       "name": "C#",
       "color": "#7355dd",
-      "size": 3638107,
+      "size": 3641442,
       "repos": 5,
-      "percent": 34.92
+      "percent": 34.94
     },
     {
       "name": "Python",
       "color": "#3572A5",
       "size": 3141145,
       "repos": 2,
-      "percent": 30.15
+      "percent": 30.14
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
       "size": 2250855,
       "repos": 2,
-      "percent": 21.61
+      "percent": 21.6
     },
     {
       "name": "HTML",
       "color": "#e34c26",
       "size": 636179,
       "repos": 5,
-      "percent": 6.11
+      "percent": 6.1
     },
     {
       "name": "CSS",
@@ -105,7 +105,7 @@
       "percent": 0.08
     }
   ],
-  "languages_total_bytes": 10417660,
+  "languages_total_bytes": 10420995,
   "settings": {
     "affiliations": [
       "OWNER"
