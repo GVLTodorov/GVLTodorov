@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:39:53Z",
+  "generated_at": "2026-12-25T10:47:20Z",
   "login": "GVLTodorov",
   "name": "Georgi Todorov",
   "followers": 5,
@@ -8,8 +8,8 @@
   "repos_total": 12,
   "repos_public": 5,
   "repos_private": 7,
-  "commits_last_year": 929,
-  "commits_all_time": 3624,
+  "commits_last_year": 932,
+  "commits_all_time": 3627,
   "commits_per_year": {
     "2019": 0,
     "2020": 962,
@@ -18,7 +18,7 @@
     "2023": 377,
     "2024": 93,
     "2025": 200,
-    "2026": 918
+    "2026": 921
   },
   "prs_total": 93,
   "prs_merged": 81,
@@ -30,37 +30,37 @@
     {
       "name": "C#",
       "color": "#7355dd",
-      "size": 3642139,
+      "size": 3667136,
       "repos": 5,
-      "percent": 34.83
+      "percent": 34.98
     },
     {
       "name": "Python",
       "color": "#3572A5",
       "size": 3143750,
       "repos": 2,
-      "percent": 30.06
+      "percent": 29.99
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
       "size": 2250855,
       "repos": 2,
-      "percent": 21.52
+      "percent": 21.47
     },
     {
       "name": "HTML",
       "color": "#e34c26",
       "size": 636179,
       "repos": 5,
-      "percent": 6.08
+      "percent": 6.07
     },
     {
       "name": "CSS",
       "color": "#663399",
       "size": 305149,
       "repos": 5,
-      "percent": 2.92
+      "percent": 2.91
     },
     {
       "name": "Go",
@@ -74,7 +74,7 @@
       "color": "#f1e05a",
       "size": 104204,
       "repos": 6,
-      "percent": 1.0
+      "percent": 0.99
     },
     {
       "name": "Dockerfile",
@@ -88,14 +88,14 @@
       "color": "#DE3941",
       "size": 34031,
       "repos": 1,
-      "percent": 0.33
+      "percent": 0.32
     },
     {
       "name": "PowerShell",
       "color": "#012456",
       "size": 21458,
       "repos": 2,
-      "percent": 0.21
+      "percent": 0.2
     },
     {
       "name": "Shell",
@@ -105,7 +105,7 @@
       "percent": 0.07
     }
   ],
-  "languages_total_bytes": 10457691,
+  "languages_total_bytes": 10482688,
   "settings": {
     "affiliations": [
       "OWNER"
