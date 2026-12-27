@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:16:53Z",
+  "generated_at": "2026-12-27T10:29:39Z",
   "login": "GVLTodorov",
   "name": "Georgi Todorov",
   "followers": 5,
@@ -8,8 +8,8 @@
   "repos_total": 12,
   "repos_public": 5,
   "repos_private": 7,
-  "commits_last_year": 940,
-  "commits_all_time": 3635,
+  "commits_last_year": 950,
+  "commits_all_time": 3645,
   "commits_per_year": {
     "2019": 0,
     "2020": 962,
@@ -18,10 +18,10 @@
     "2023": 377,
     "2024": 93,
     "2025": 200,
-    "2026": 929
+    "2026": 939
   },
-  "prs_total": 93,
-  "prs_merged": 81,
+  "prs_total": 95,
+  "prs_merged": 83,
   "issues_total": 9,
   "reviews_all_time": 0,
   "contributed_to": 16,
