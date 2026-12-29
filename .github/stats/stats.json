@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T11:51:14Z",
+  "generated_at": "2026-12-29T11:18:33Z",
   "login": "GVLTodorov",
   "name": "Georgi Todorov",
   "followers": 5,
@@ -8,8 +8,8 @@
   "repos_total": 12,
   "repos_public": 5,
   "repos_private": 7,
-  "commits_last_year": 950,
-  "commits_all_time": 3645,
+  "commits_last_year": 964,
+  "commits_all_time": 3659,
   "commits_per_year": {
     "2019": 0,
     "2020": 962,
@@ -18,10 +18,10 @@
     "2023": 377,
     "2024": 93,
     "2025": 200,
-    "2026": 939
+    "2026": 953
   },
-  "prs_total": 95,
-  "prs_merged": 83,
+  "prs_total": 96,
+  "prs_merged": 84,
   "issues_total": 9,
   "reviews_all_time": 0,
   "contributed_to": 16,
@@ -32,56 +32,63 @@
       "color": "#7355dd",
       "size": 3658985,
       "repos": 5,
-      "percent": 34.93
+      "percent": 34.57
     },
     {
       "name": "Python",
       "color": "#3572A5",
       "size": 3143750,
       "repos": 2,
-      "percent": 30.01
+      "percent": 29.7
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
       "size": 2250855,
       "repos": 2,
-      "percent": 21.49
+      "percent": 21.27
     },
     {
       "name": "HTML",
       "color": "#e34c26",
       "size": 636179,
       "repos": 5,
-      "percent": 6.07
+      "percent": 6.01
     },
     {
       "name": "CSS",
       "color": "#663399",
       "size": 305149,
       "repos": 5,
-      "percent": 2.91
+      "percent": 2.88
     },
     {
       "name": "Go",
       "color": "#00ADD8",
       "size": 264978,
       "repos": 1,
-      "percent": 2.53
+      "percent": 2.5
+    },
+    {
+      "name": "Rust",
+      "color": "#dea584",
+      "size": 106473,
+      "repos": 1,
+      "percent": 1.01
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
       "size": 104204,
       "repos": 6,
-      "percent": 0.99
+      "percent": 0.98
     },
     {
       "name": "Dockerfile",
       "color": "#384d54",
-      "size": 47129,
+      "size": 49687,
       "repos": 11,
-      "percent": 0.45
+      "percent": 0.47
     },
     {
       "name": "RouterOS Script",
@@ -105,7 +112,7 @@
       "percent": 0.07
     }
   ],
-  "languages_total_bytes": 10474537,
+  "languages_total_bytes": 10583568,
   "settings": {
     "affiliations": [
       "OWNER"
