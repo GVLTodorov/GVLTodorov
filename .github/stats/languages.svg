@@ -11,14 +11,14 @@
 </style>
 <rect class="bg" x="0.5" y="0.5" rx="6" width="494" height="199"/>
 <text class="title" x="25" y="36">Most Used Languages</text>
-<clipPath id="bar"><rect x="25" y="54" width="445" height="8" rx="4"/></clipPath><rect class="track" x="25" y="54" width="445" height="8" rx="4"/><g clip-path="url(#bar)"><rect class="seg" x="25.00" y="53" width="153.29" height="10" fill="#7355dd"/><rect class="seg" x="178.29" y="53" width="131.71" height="10" fill="#3572A5"/><rect class="seg" x="310.00" y="53" width="94.30" height="10" fill="#3178c6"/><rect class="seg" x="404.30" y="53" width="26.65" height="10" fill="#e34c26"/><rect class="seg" x="430.96" y="53" width="12.93" height="10" fill="#663399"/><rect class="seg" x="443.89" y="53" width="11.10" height="10" fill="#00ADD8"/><rect class="seg" x="454.99" y="53" width="5.91" height="10" fill="#dea584"/><rect class="seg" x="460.90" y="53" width="4.37" height="10" fill="#f1e05a"/><rect class="track" x="465.27" y="54" width="4.73" height="8"/></g>
-<g transform="translate(25,86)"><circle cx="5" cy="-4" r="5" fill="#7355dd"/><text class="lang" x="16" y="0">C# 34.45%</text></g>
-<g transform="translate(247,86)"><circle cx="5" cy="-4" r="5" fill="#3572A5"/><text class="lang" x="16" y="0">Python 29.60%</text></g>
-<g transform="translate(25,110)"><circle cx="5" cy="-4" r="5" fill="#3178c6"/><text class="lang" x="16" y="0">TypeScript 21.19%</text></g>
+<clipPath id="bar"><rect x="25" y="54" width="445" height="8" rx="4"/></clipPath><rect class="track" x="25" y="54" width="445" height="8" rx="4"/><g clip-path="url(#bar)"><rect class="seg" x="25.00" y="53" width="153.23" height="10" fill="#7355dd"/><rect class="seg" x="178.23" y="53" width="131.65" height="10" fill="#3572A5"/><rect class="seg" x="309.88" y="53" width="94.26" height="10" fill="#3178c6"/><rect class="seg" x="404.13" y="53" width="26.64" height="10" fill="#e34c26"/><rect class="seg" x="430.78" y="53" width="12.93" height="10" fill="#663399"/><rect class="seg" x="443.70" y="53" width="11.10" height="10" fill="#00ADD8"/><rect class="seg" x="454.80" y="53" width="5.91" height="10" fill="#dea584"/><rect class="seg" x="460.71" y="53" width="4.56" height="10" fill="#f1e05a"/><rect class="track" x="465.27" y="54" width="4.73" height="8"/></g>
+<g transform="translate(25,86)"><circle cx="5" cy="-4" r="5" fill="#7355dd"/><text class="lang" x="16" y="0">C# 34.43%</text></g>
+<g transform="translate(247,86)"><circle cx="5" cy="-4" r="5" fill="#3572A5"/><text class="lang" x="16" y="0">Python 29.58%</text></g>
+<g transform="translate(25,110)"><circle cx="5" cy="-4" r="5" fill="#3178c6"/><text class="lang" x="16" y="0">TypeScript 21.18%</text></g>
 <g transform="translate(247,110)"><circle cx="5" cy="-4" r="5" fill="#e34c26"/><text class="lang" x="16" y="0">HTML 5.99%</text></g>
 <g transform="translate(25,134)"><circle cx="5" cy="-4" r="5" fill="#663399"/><text class="lang" x="16" y="0">CSS 2.91%</text></g>
 <g transform="translate(247,134)"><circle cx="5" cy="-4" r="5" fill="#00ADD8"/><text class="lang" x="16" y="0">Go 2.49%</text></g>
 <g transform="translate(25,158)"><circle cx="5" cy="-4" r="5" fill="#dea584"/><text class="lang" x="16" y="0">Rust 1.33%</text></g>
-<g transform="translate(247,158)"><circle cx="5" cy="-4" r="5" fill="#f1e05a"/><text class="lang" x="16" y="0">JavaScript 0.98%</text></g>
-<text class="muted" x="470" y="186" text-anchor="end">12 repos · updated 2026-12-30</text>
+<g transform="translate(247,158)"><circle cx="5" cy="-4" r="5" fill="#f1e05a"/><text class="lang" x="16" y="0">JavaScript 1.03%</text></g>
+<text class="muted" x="470" y="186" text-anchor="end">12 repos · updated 2026-12-31</text>
 </svg>

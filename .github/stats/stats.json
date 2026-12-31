@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:55:40Z",
+  "generated_at": "2026-12-31T11:15:17Z",
   "login": "GVLTodorov",
   "name": "Georgi Todorov",
   "followers": 5,
@@ -8,8 +8,8 @@
   "repos_total": 12,
   "repos_public": 5,
   "repos_private": 7,
-  "commits_last_year": 974,
-  "commits_all_time": 3669,
+  "commits_last_year": 984,
+  "commits_all_time": 3684,
   "commits_per_year": {
     "2019": 0,
     "2020": 962,
@@ -18,10 +18,10 @@
     "2023": 377,
     "2024": 93,
     "2025": 200,
-    "2026": 963
+    "2026": 978
   },
-  "prs_total": 98,
-  "prs_merged": 86,
+  "prs_total": 102,
+  "prs_merged": 90,
   "issues_total": 9,
   "reviews_all_time": 0,
   "contributed_to": 16,
@@ -32,21 +32,21 @@
       "color": "#7355dd",
       "size": 3658985,
       "repos": 5,
-      "percent": 34.45
+      "percent": 34.43
     },
     {
       "name": "Python",
       "color": "#3572A5",
       "size": 3143750,
       "repos": 2,
-      "percent": 29.6
+      "percent": 29.58
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
       "size": 2250855,
       "repos": 2,
-      "percent": 21.19
+      "percent": 21.18
     },
     {
       "name": "HTML",
@@ -79,9 +79,9 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "size": 104204,
+      "size": 108940,
       "repos": 6,
-      "percent": 0.98
+      "percent": 1.03
     },
     {
       "name": "Dockerfile",
@@ -112,7 +112,7 @@
       "percent": 0.07
     }
   ],
-  "languages_total_bytes": 10621704,
+  "languages_total_bytes": 10626440,
   "settings": {
     "affiliations": [
       "OWNER"
