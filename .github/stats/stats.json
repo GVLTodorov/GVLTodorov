@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:15:17Z",
+  "generated_at": "2027-01-01T11:24:39Z",
   "login": "GVLTodorov",
   "name": "Georgi Todorov",
   "followers": 5,
@@ -8,8 +8,8 @@
   "repos_total": 12,
   "repos_public": 5,
   "repos_private": 7,
-  "commits_last_year": 984,
-  "commits_all_time": 3684,
+  "commits_last_year": 1000,
+  "commits_all_time": 3706,
   "commits_per_year": {
     "2019": 0,
     "2020": 962,
@@ -18,10 +18,11 @@
     "2023": 377,
     "2024": 93,
     "2025": 200,
-    "2026": 978
+    "2026": 992,
+    "2027": 8
   },
-  "prs_total": 102,
-  "prs_merged": 90,
+  "prs_total": 104,
+  "prs_merged": 92,
   "issues_total": 9,
   "reviews_all_time": 0,
   "contributed_to": 16,
@@ -60,14 +61,14 @@
       "color": "#663399",
       "size": 308712,
       "repos": 5,
-      "percent": 2.91
+      "percent": 2.9
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "size": 264978,
+      "size": 267069,
       "repos": 1,
-      "percent": 2.49
+      "percent": 2.51
     },
     {
       "name": "Rust",
@@ -81,7 +82,7 @@
       "color": "#f1e05a",
       "size": 108940,
       "repos": 6,
-      "percent": 1.03
+      "percent": 1.02
     },
     {
       "name": "Dockerfile",
@@ -112,7 +113,7 @@
       "percent": 0.07
     }
   ],
-  "languages_total_bytes": 10626440,
+  "languages_total_bytes": 10628531,
   "settings": {
     "affiliations": [
       "OWNER"
